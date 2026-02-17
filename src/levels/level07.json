@@ -1,0 +1,22 @@
+{
+  "id": "level-07",
+  "number": 7,
+  "title": "Reuse",
+  "description": "Navigate around obstacles. Define a function once, then call it multiple times to reuse your solution.",
+  "learningTarget": "Loop reuse",
+  "grid": { "width": 8, "height": 6 },
+  "playerStart": { "x": 1, "y": 2 },
+  "exit": { "x": 6, "y": 2 },
+  "walls": [
+    { "x": 0, "y": 0 }, { "x": 1, "y": 0 }, { "x": 2, "y": 0 }, { "x": 3, "y": 0 }, { "x": 4, "y": 0 }, { "x": 5, "y": 0 }, { "x": 6, "y": 0 }, { "x": 7, "y": 0 },
+    { "x": 0, "y": 1 }, { "x": 5, "y": 1 }, { "x": 7, "y": 1 },
+    { "x": 0, "y": 2 }, { "x": 2, "y": 2 }, { "x": 5, "y": 2 }, { "x": 7, "y": 2 },
+    { "x": 0, "y": 3 }, { "x": 2, "y": 3 }, { "x": 5, "y": 3 }, { "x": 7, "y": 3 },
+    { "x": 0, "y": 4 }, { "x": 2, "y": 4 }, { "x": 7, "y": 4 },
+    { "x": 0, "y": 5 }, { "x": 1, "y": 5 }, { "x": 2, "y": 5 }, { "x": 3, "y": 5 }, { "x": 4, "y": 5 }, { "x": 5, "y": 5 }, { "x": 6, "y": 5 }, { "x": 7, "y": 5 }
+  ],
+  "collectibles": [],
+  "constraints": {},
+  "starterCode": "// def name { commands } defines a function\n// Write the function name to call it\n// Use a function to avoid repeating code\n\n",
+  "hints": ["Notice the repeating pattern: move down, right, up", "Define a function for the pattern, then call it twice"]
+}

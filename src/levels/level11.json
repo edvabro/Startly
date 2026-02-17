@@ -1,0 +1,20 @@
+{
+  "id": "level-11",
+  "number": 11,
+  "title": "Hidden Error",
+  "description": "Your code may seem correct at first, but a small mistake will cause failure much later in execution. Trace through carefully.",
+  "learningTarget": "Delayed failure",
+  "grid": { "width": 11, "height": 4 },
+  "playerStart": { "x": 1, "y": 2 },
+  "exit": { "x": 9, "y": 2 },
+  "walls": [
+    { "x": 0, "y": 0 }, { "x": 1, "y": 0 }, { "x": 2, "y": 0 }, { "x": 3, "y": 0 }, { "x": 4, "y": 0 }, { "x": 5, "y": 0 }, { "x": 6, "y": 0 }, { "x": 7, "y": 0 }, { "x": 8, "y": 0 }, { "x": 9, "y": 0 }, { "x": 10, "y": 0 },
+    { "x": 0, "y": 1 }, { "x": 10, "y": 1 },
+    { "x": 0, "y": 2 }, { "x": 10, "y": 2 },
+    { "x": 0, "y": 3 }, { "x": 1, "y": 3 }, { "x": 2, "y": 3 }, { "x": 3, "y": 3 }, { "x": 4, "y": 3 }, { "x": 5, "y": 3 }, { "x": 6, "y": 3 }, { "x": 7, "y": 3 }, { "x": 8, "y": 3 }, { "x": 9, "y": 3 }, { "x": 10, "y": 3 }
+  ],
+  "collectibles": [],
+  "constraints": {},
+  "starterCode": "// Count very carefully\n// A mistake here won't be obvious until you run the code\n\n",
+  "hints": ["Count the exact number of tiles to move", "Test your solution mentally step by step"]
+}

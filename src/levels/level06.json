@@ -1,0 +1,25 @@
+{
+  "id": "level-06",
+  "number": 6,
+  "title": "Colored Zones",
+  "description": "Navigate through blue zone, collect books, reach green goal. Avoid red zone. Maximum 10 lines allowed.",
+  "learningTarget": "Loop scope correctness",
+  "grid": { "width": 8, "height": 4 },
+  "playerStart": { "x": 1, "y": 2 },
+  "exit": { "x": 6, "y": 0 },
+  "walls": [
+    { "x": 0, "y": 0 }, { "x": 1, "y": 0 }, { "x": 2, "y": 0 }, { "x": 3, "y": 0 }, { "x": 4, "y": 0 }, { "x": 5, "y": 0 }, { "x": 7, "y": 0 },
+    { "x": 0, "y": 1 }, { "x": 7, "y": 1 },
+    { "x": 0, "y": 2 }, { "x": 7, "y": 2 },
+    { "x": 0, "y": 3 }, { "x": 1, "y": 3 }, { "x": 2, "y": 3 }, { "x": 3, "y": 3 }, { "x": 4, "y": 3 }, { "x": 5, "y": 3 }, { "x": 6, "y": 3 }, { "x": 7, "y": 3 }
+  ],
+  "collectibles": [
+    { "id": "book-1", "type": "book", "x": 2, "y": 2 },
+    { "id": "book-2", "type": "book", "x": 3, "y": 2 },
+    { "id": "book-3", "type": "book", "x": 4, "y": 2 },
+    { "id": "book-4", "type": "book", "x": 5, "y": 2 }
+  ],
+  "constraints": { "collectAll": true, "maxLines": 10 },
+  "starterCode": "// Collect all books, then reach green goal\n// Maximum 10 lines\n// Plan your route carefully\n\n",
+  "hints": ["Collect books in the blue zone (row 2)", "Then move up to the green goal (row 0)", "Use repeat for the book collection pattern"]
+}

@@ -1,0 +1,179 @@
+/* ═══════════════════════════════════════════════════════════════════
+   TUTORIAL OVERLAY
+   ═══════════════════════════════════════════════════════════════════ */
+
+.tutorial-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.3s ease;
+}
+
+.tutorial-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(10, 10, 18, 0.85);
+  backdrop-filter: blur(4px);
+}
+
+/* Highlight specific areas */
+.tutorial-backdrop.highlight-editor::after,
+.tutorial-backdrop.highlight-canvas::after,
+.tutorial-backdrop.highlight-run::after {
+  content: '';
+  position: absolute;
+  border: 3px solid var(--color-primary);
+  border-radius: var(--radius-xl);
+  box-shadow: 0 0 30px rgba(0, 212, 255, 0.4);
+  animation: pulse-border 1.5s ease-in-out infinite;
+}
+
+.tutorial-backdrop.highlight-editor::after {
+  right: 16px;
+  top: 200px;
+  width: 380px;
+  height: 300px;
+}
+
+.tutorial-backdrop.highlight-run::after {
+  right: 16px;
+  bottom: 80px;
+  width: 380px;
+  height: 50px;
+}
+
+.tutorial-backdrop.highlight-canvas::after {
+  left: 16px;
+  top: 16px;
+  width: calc(100% - 432px);
+  height: calc(100% - 32px);
+}
+
+@keyframes pulse-border {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   TUTORIAL CARD
+   ───────────────────────────────────────────────────────────────────── */
+
+.tutorial-card {
+  position: relative;
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-xl);
+  max-width: 400px;
+  width: 90%;
+  box-shadow: var(--shadow-lg);
+  animation: slideUp 0.4s ease;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   PROGRESS DOTS
+   ───────────────────────────────────────────────────────────────────── */
+
+.tutorial-progress {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-lg);
+}
+
+.progress-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-border);
+  transition: all var(--transition-fast);
+}
+
+.progress-dot.active {
+  background: var(--color-primary);
+  transform: scale(1.2);
+}
+
+.progress-dot.done {
+  background: var(--color-success);
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   CONTENT
+   ───────────────────────────────────────────────────────────────────── */
+
+.tutorial-title {
+  font-family: var(--font-display);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  margin: 0 0 var(--spacing-sm) 0;
+  text-align: center;
+}
+
+.tutorial-content {
+  font-family: var(--font-body);
+  font-size: var(--font-size-md);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  margin: 0 0 var(--spacing-lg) 0;
+  text-align: center;
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   ACTIONS
+   ───────────────────────────────────────────────────────────────────── */
+
+.tutorial-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tutorial-skip {
+  background: none;
+  border: none;
+  font-family: var(--font-body);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  cursor: pointer;
+  padding: var(--spacing-sm);
+  transition: color var(--transition-fast);
+}
+
+.tutorial-skip:hover {
+  color: var(--color-text-secondary);
+}
+
+.tutorial-next {
+  padding: var(--spacing-sm) var(--spacing-lg);
+  font-family: var(--font-display);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-bg-deep);
+  background: var(--color-primary);
+  border: none;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.tutorial-next:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-glow);
+}
+

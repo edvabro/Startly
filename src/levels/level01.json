@@ -1,0 +1,23 @@
+{
+  "id": "level-01",
+  "number": 1,
+  "title": "Cross Pattern",
+  "description": "Collect both books. You can use up to 12 lines. Each line can hold one command (F, R, L, U, D, repeat, def, etc.).",
+  "learningTarget": "Linear sequencing",
+  "grid": { "width": 5, "height": 5 },
+  "playerStart": { "x": 2, "y": 2 },
+  "exit": { "x": 2, "y": 2 },
+  "walls": [
+    { "x": 0, "y": 0 }, { "x": 1, "y": 0 }, { "x": 3, "y": 0 }, { "x": 4, "y": 0 },
+    { "x": 0, "y": 1 }, { "x": 4, "y": 1 },
+    { "x": 0, "y": 3 }, { "x": 4, "y": 3 },
+    { "x": 0, "y": 4 }, { "x": 1, "y": 4 }, { "x": 3, "y": 4 }, { "x": 4, "y": 4 }
+  ],
+  "collectibles": [
+    { "id": "book-1", "type": "book", "x": 0, "y": 2 },
+    { "id": "book-2", "type": "book", "x": 4, "y": 2 }
+  ],
+  "constraints": { "collectAll": true, "maxLines": 12 },
+  "starterCode": "// Collect both books and return to start\n// Maximum 12 lines allowed\n// Each line = one command\n\n",
+  "hints": ["Go left to collect first book, then right to collect second", "Remember to return to the center"]
+}

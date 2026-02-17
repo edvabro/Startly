@@ -1,0 +1,90 @@
+/* ═══════════════════════════════════════════════════════════════════
+   CODE EDITOR
+   ═══════════════════════════════════════════════════════════════════ */
+
+.code-editor {
+  flex: 1;
+  display: flex;
+  background: var(--color-bg-deep);
+  overflow: hidden;
+  min-height: 0;
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   LINE NUMBERS
+   ───────────────────────────────────────────────────────────────────── */
+
+.line-numbers {
+  display: flex;
+  flex-direction: column;
+  padding: var(--spacing-md) var(--spacing-sm);
+  background: var(--color-bg-surface);
+  border-right: 1px solid var(--color-border);
+  font-family: var(--font-mono);
+  font-size: var(--font-size-sm);
+  line-height: 1.6;
+  color: var(--color-text-muted);
+  text-align: right;
+  user-select: none;
+  min-width: 40px;
+}
+
+.line-numbers span {
+  height: 1.6em;
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   TEXTAREA
+   ───────────────────────────────────────────────────────────────────── */
+
+.code-textarea {
+  flex: 1;
+  padding: var(--spacing-md);
+  background: transparent;
+  border: none;
+  outline: none;
+  resize: none;
+  font-family: var(--font-mono);
+  font-size: var(--font-size-sm);
+  line-height: 1.6;
+  color: var(--color-text-primary);
+  caret-color: var(--color-primary);
+  tab-size: 2;
+  overflow: auto;
+}
+
+.code-textarea::placeholder {
+  color: var(--color-text-muted);
+}
+
+.code-textarea:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.code-textarea::selection {
+  background: var(--color-primary-muted);
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   SCROLLBAR
+   ───────────────────────────────────────────────────────────────────── */
+
+.code-textarea::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.code-textarea::-webkit-scrollbar-track {
+  background: var(--color-bg-surface);
+}
+
+.code-textarea::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: var(--radius-sm);
+}
+
+.code-textarea::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-muted);
+}
+

@@ -1,0 +1,23 @@
+{
+  "id": "level-10",
+  "number": 10,
+  "title": "Exception",
+  "description": "Most of the path follows a pattern, but one section is different. Handle the exception correctly.",
+  "learningTarget": "Pattern with exception",
+  "grid": { "width": 10, "height": 5 },
+  "playerStart": { "x": 1, "y": 2 },
+  "exit": { "x": 8, "y": 2 },
+  "walls": [
+    { "x": 0, "y": 0 }, { "x": 1, "y": 0 }, { "x": 2, "y": 0 }, { "x": 3, "y": 0 }, { "x": 4, "y": 0 }, { "x": 5, "y": 0 }, { "x": 6, "y": 0 }, { "x": 7, "y": 0 }, { "x": 8, "y": 0 }, { "x": 9, "y": 0 },
+    { "x": 0, "y": 1 }, { "x": 9, "y": 1 },
+    { "x": 0, "y": 2 }, { "x": 9, "y": 2 },
+    { "x": 0, "y": 3 }, { "x": 9, "y": 3 },
+    { "x": 0, "y": 4 }, { "x": 1, "y": 4 }, { "x": 2, "y": 4 }, { "x": 3, "y": 4 }, { "x": 4, "y": 4 }, { "x": 5, "y": 4 }, { "x": 6, "y": 4 }, { "x": 7, "y": 4 }, { "x": 8, "y": 4 }, { "x": 9, "y": 4 }
+  ],
+  "collectibles": [
+    { "id": "book-1", "type": "book", "x": 5, "y": 2 }
+  ],
+  "constraints": { "collectAll": true },
+  "starterCode": "// Most tiles: move forward\n// Exception: one tile has a book\n// Handle the pattern and the exception\n\n",
+  "hints": ["Use repeat for most moves, but handle the book collection separately", "Think about what happens before and after the book"]
+}

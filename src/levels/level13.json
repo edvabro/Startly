@@ -1,0 +1,19 @@
+{
+  "id": "level-13",
+  "number": 13,
+  "title": "Simple Trap",
+  "description": "This looks trivial - just move forward. But the step limit is tighter than it appears. The obvious solution exceeds the limit.",
+  "learningTarget": "Deceptive simplicity",
+  "grid": { "width": 6, "height": 3 },
+  "playerStart": { "x": 1, "y": 1 },
+  "exit": { "x": 4, "y": 1 },
+  "walls": [
+    { "x": 0, "y": 0 }, { "x": 1, "y": 0 }, { "x": 2, "y": 0 }, { "x": 3, "y": 0 }, { "x": 4, "y": 0 }, { "x": 5, "y": 0 },
+    { "x": 0, "y": 1 }, { "x": 5, "y": 1 },
+    { "x": 0, "y": 2 }, { "x": 1, "y": 2 }, { "x": 2, "y": 2 }, { "x": 3, "y": 2 }, { "x": 4, "y": 2 }, { "x": 5, "y": 2 }
+  ],
+  "collectibles": [],
+  "constraints": { "maxSteps": 3 },
+  "starterCode": "// Looks simple: just move forward\n// But maximum 3 steps allowed\n// Count carefully\n\n",
+  "hints": ["Count the exact number of tiles from start to exit", "The step limit is exactly what you need - no more"]
+}

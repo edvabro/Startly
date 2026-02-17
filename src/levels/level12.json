@@ -1,0 +1,27 @@
+{
+  "id": "level-12",
+  "number": 12,
+  "title": "Complex Route",
+  "description": "Multiple books to collect, multiple turns, multiple constraints. Track everything simultaneously: position, orientation, items collected, steps taken.",
+  "learningTarget": "High cognitive load",
+  "grid": { "width": 8, "height": 7 },
+  "playerStart": { "x": 1, "y": 5 },
+  "exit": { "x": 6, "y": 1 },
+  "walls": [
+    { "x": 0, "y": 0 }, { "x": 1, "y": 0 }, { "x": 2, "y": 0 }, { "x": 3, "y": 0 }, { "x": 4, "y": 0 }, { "x": 5, "y": 0 }, { "x": 6, "y": 0 }, { "x": 7, "y": 0 },
+    { "x": 0, "y": 1 }, { "x": 7, "y": 1 },
+    { "x": 0, "y": 2 }, { "x": 7, "y": 2 },
+    { "x": 0, "y": 3 }, { "x": 7, "y": 3 },
+    { "x": 0, "y": 4 }, { "x": 7, "y": 4 },
+    { "x": 0, "y": 5 }, { "x": 7, "y": 5 },
+    { "x": 0, "y": 6 }, { "x": 1, "y": 6 }, { "x": 2, "y": 6 }, { "x": 3, "y": 6 }, { "x": 4, "y": 6 }, { "x": 5, "y": 6 }, { "x": 6, "y": 6 }, { "x": 7, "y": 6 }
+  ],
+  "collectibles": [
+    { "id": "book-1", "type": "book", "x": 3, "y": 4 },
+    { "id": "book-2", "type": "book", "x": 5, "y": 3 },
+    { "id": "book-3", "type": "book", "x": 4, "y": 2 }
+  ],
+  "constraints": { "collectAll": true, "maxSteps": 18 },
+  "starterCode": "// Collect all 3 books and reach exit\n// Maximum 18 steps\n// Plan the optimal route\n\n",
+  "hints": ["Find the shortest route that collects all books", "Consider the order you visit the books"]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "level-14",
+  "number": 14,
+  "title": "Optimal Path",
+  "description": "Every step must be perfect. There is one optimal solution - anything else will fail the step limit. Find it exactly.",
+  "learningTarget": "Near-optimal logic required",
+  "grid": { "width": 9, "height": 9 },
+  "playerStart": { "x": 1, "y": 7 },
+  "exit": { "x": 7, "y": 1 },
+  "walls": [
+    { "x": 0, "y": 0 }, { "x": 1, "y": 0 }, { "x": 2, "y": 0 }, { "x": 3, "y": 0 }, { "x": 4, "y": 0 }, { "x": 5, "y": 0 }, { "x": 6, "y": 0 }, { "x": 7, "y": 0 }, { "x": 8, "y": 0 },
+    { "x": 0, "y": 1 }, { "x": 8, "y": 1 },
+    { "x": 0, "y": 2 }, { "x": 8, "y": 2 },
+    { "x": 0, "y": 3 }, { "x": 8, "y": 3 },
+    { "x": 0, "y": 4 }, { "x": 8, "y": 4 },
+    { "x": 0, "y": 5 }, { "x": 8, "y": 5 },
+    { "x": 0, "y": 6 }, { "x": 8, "y": 6 },
+    { "x": 0, "y": 7 }, { "x": 8, "y": 7 },
+    { "x": 0, "y": 8 }, { "x": 1, "y": 8 }, { "x": 2, "y": 8 }, { "x": 3, "y": 8 }, { "x": 4, "y": 8 }, { "x": 5, "y": 8 }, { "x": 6, "y": 8 }, { "x": 7, "y": 8 }, { "x": 8, "y": 8 }
+  ],
+  "collectibles": [
+    { "id": "book-1", "type": "book", "x": 4, "y": 4 }
+  ],
+  "constraints": { "collectAll": true, "maxSteps": 12 },
+  "starterCode": "// Maximum 12 steps\n// Find the exactly optimal path\n// One step too many and you fail\n\n",
+  "hints": ["The optimal path collects the book and reaches exit in exactly 12 steps", "Plan each step carefully - there's no margin for error"]
+}

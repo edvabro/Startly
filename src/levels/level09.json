@@ -1,0 +1,24 @@
+{
+  "id": "level-09",
+  "number": 9,
+  "title": "Nested Logic",
+  "description": "The path has a nested structure: an outer pattern that repeats, and each repetition contains an inner pattern. Use nested loops or nested function calls.",
+  "learningTarget": "Nested reasoning",
+  "grid": { "width": 8, "height": 8 },
+  "playerStart": { "x": 1, "y": 6 },
+  "exit": { "x": 6, "y": 1 },
+  "walls": [
+    { "x": 0, "y": 0 }, { "x": 1, "y": 0 }, { "x": 2, "y": 0 }, { "x": 3, "y": 0 }, { "x": 4, "y": 0 }, { "x": 5, "y": 0 }, { "x": 6, "y": 0 }, { "x": 7, "y": 0 },
+    { "x": 0, "y": 1 }, { "x": 7, "y": 1 },
+    { "x": 0, "y": 2 }, { "x": 7, "y": 2 },
+    { "x": 0, "y": 3 }, { "x": 7, "y": 3 },
+    { "x": 0, "y": 4 }, { "x": 7, "y": 4 },
+    { "x": 0, "y": 5 }, { "x": 7, "y": 5 },
+    { "x": 0, "y": 6 }, { "x": 7, "y": 6 },
+    { "x": 0, "y": 7 }, { "x": 1, "y": 7 }, { "x": 2, "y": 7 }, { "x": 3, "y": 7 }, { "x": 4, "y": 7 }, { "x": 5, "y": 7 }, { "x": 6, "y": 7 }, { "x": 7, "y": 7 }
+  ],
+  "collectibles": [],
+  "constraints": {},
+  "starterCode": "// Outer pattern repeats: move right then up\n// Inner pattern: each direction requires multiple moves\n// Use nested repeat blocks\n\n",
+  "hints": ["Outer loop: repeat the right-then-up pattern", "Inner loops: move right multiple times, then move up multiple times"]
+}

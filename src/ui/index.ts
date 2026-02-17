@@ -1,0 +1,10 @@
+export { GameCanvas } from './GameCanvas';
+export { EditorPanel } from './EditorPanel';
+export { CodeEditor } from './CodeEditor';
+export { ActionButtons } from './ActionButtons';
+export { LevelInfo } from './LevelInfo';
+export { ExecutionStatus } from './ExecutionStatus';
+export { CollectiblesHUD } from './CollectiblesHUD';
+export { TitleScreen } from './TitleScreen';
+export { TutorialOverlay } from './TutorialOverlay';
+export { ConfirmDialog } from './ConfirmDialog';

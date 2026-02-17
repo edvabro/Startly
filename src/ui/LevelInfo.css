@@ -1,0 +1,52 @@
+/* ═══════════════════════════════════════════════════════════════════
+   LEVEL INFO CARD
+   ═══════════════════════════════════════════════════════════════════ */
+
+.level-info {
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-lg);
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   LEVEL BADGE
+   ───────────────────────────────────────────────────────────────────── */
+
+.level-badge {
+  display: inline-block;
+  margin-bottom: var(--spacing-sm);
+}
+
+.level-number {
+  font-family: var(--font-mono);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary);
+  background: var(--color-primary-muted);
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ─────────────────────────────────────────────────────────────────────
+   TITLE & DESCRIPTION
+   ───────────────────────────────────────────────────────────────────── */
+
+.level-title {
+  font-family: var(--font-display);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  margin: 0 0 var(--spacing-sm) 0;
+}
+
+.level-description {
+  font-family: var(--font-body);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  margin: 0;
+}
+

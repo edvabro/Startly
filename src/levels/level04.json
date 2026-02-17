@@ -1,0 +1,26 @@
+{
+  "id": "level-04",
+  "number": 4,
+  "title": "L-Shaped Path",
+  "description": "Navigate the L-shaped path. Maximum 7 lines allowed. Each line = one command.",
+  "learningTarget": "Pattern recognition",
+  "grid": { "width": 8, "height": 8 },
+  "playerStart": { "x": 1, "y": 6 },
+  "exit": { "x": 6, "y": 1 },
+  "walls": [
+    { "x": 0, "y": 0 }, { "x": 1, "y": 0 }, { "x": 2, "y": 0 }, { "x": 3, "y": 0 }, { "x": 4, "y": 0 }, { "x": 5, "y": 0 }, { "x": 7, "y": 0 },
+    { "x": 0, "y": 1 }, { "x": 7, "y": 1 },
+    { "x": 0, "y": 2 }, { "x": 7, "y": 2 },
+    { "x": 0, "y": 3 }, { "x": 7, "y": 3 },
+    { "x": 0, "y": 4 }, { "x": 7, "y": 4 },
+    { "x": 0, "y": 5 }, { "x": 7, "y": 5 },
+    { "x": 0, "y": 6 }, { "x": 7, "y": 6 },
+    { "x": 0, "y": 7 }, { "x": 1, "y": 7 }, { "x": 2, "y": 7 }, { "x": 3, "y": 7 }, { "x": 4, "y": 7 }, { "x": 5, "y": 7 }, { "x": 6, "y": 7 }, { "x": 7, "y": 7 }
+  ],
+  "collectibles": [
+    { "id": "book-1", "type": "book", "x": 6, "y": 6 }
+  ],
+  "constraints": { "collectAll": true, "maxLines": 7 },
+  "starterCode": "// Navigate the L-shaped path\n// Maximum 7 lines\n// Pattern: move right, then move up\n\n",
+  "hints": ["Move right several times, then turn up and move up", "Use repeat for the repeating moves"]
+}
